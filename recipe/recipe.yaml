@@ -10,7 +10,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/jhub_apps-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/j/jhub-apps/jhub_apps-${{ version }}.tar.gz
   sha256: 70ad77333a31b560817e4f02d7b966257c32ffe97e911594e0f69b3ffe6bd8c4
 
 build:
